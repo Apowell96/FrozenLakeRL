@@ -2,3 +2,5 @@ gymnasium
 numpy
 matplotlib
 notebook
+ipython
+gymnasium[classic-control]
